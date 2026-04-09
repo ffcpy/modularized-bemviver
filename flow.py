@@ -2,16 +2,17 @@ from utils.utils import *
 from sections.ident import *
 from sections.an_creat import *
 from sections.school import *
-from sections.professionals import neuro, psico, fono, t_o, nutri, psipeda, psimot, a_t, musico
+from professionals import neuro, psico, fono, t_o, nutri, psipeda, psimot, a_t, musico
 from sections.ling_comunic import*
+from menu import *
 
 
 anamnese ={}
 def run(anamnese):
-    init_menu(anamnese)
+    init_menu()
     child_ident(anamnese)
-    parents(anamnese)
-    school(anamnese)
+    parents_id(anamnese)
+    school_info(anamnese)
     historical_school(anamnese)
     diagnostic(anamnese)
     birth(anamnese)

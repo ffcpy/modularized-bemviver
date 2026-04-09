@@ -56,14 +56,14 @@ def pdf_creat(anamnese):
             #.   COMPORTAMENTO  --------------
 
     add_titulo("6. COMPORTAMENTO")
-    for k, v in anamnese["Interacao_social_e_comportament"].items():
+    for k, v in anamnese["Interacao_social_e_comportamento"].items():
             add_texto(f"{k}: {v}")
 
 
             #    FINALIZACAO -------------
 
     add_titulo("FINALIZACÃO")
-    for k, v in anamnese["finalizacao"].items():
+    for k, v in anamnese["Finalizacao"].items():
             add_texto(f"{k}: {v}")
                       
     doc.build(elementos)

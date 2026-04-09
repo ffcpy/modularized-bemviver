@@ -1,5 +1,5 @@
 from utils.utils import question_sn
-from finish import *
+from .finish import *
 
 def sug_enc(anamnese):
     print("--------------------------------------------")

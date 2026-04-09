@@ -1,7 +1,7 @@
-from sections import school
+from .school import school_info
 
 
-def parents(anamnese):
+def parents_id(anamnese):
     print("1.1 IDENTIFICAÇÃO DOS RESPONSÁVEIS")
     while True:
         try:
@@ -27,4 +27,4 @@ def parents(anamnese):
         "Profissao" : job_p,
         "Telefone" : tel_p
     }
-    school(anamnese)
+    school_info(anamnese)

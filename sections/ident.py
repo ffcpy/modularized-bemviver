@@ -1,5 +1,5 @@
 from datetime import datetime 
-from sections import parents
+from .parents import parents_id
 
 def child_ident(anamnese):
     while True:
@@ -51,6 +51,8 @@ def child_ident(anamnese):
         else:
             print("Resposta não registrada, digite uma opção válida.")
 
+    
+
     anamnese["Identificacao"] = {
         "Nome" : name,
         "Data_de_Nascimento" : date_birth,
@@ -59,4 +61,4 @@ def child_ident(anamnese):
         "Endereco" : postal,
         "Naturalidade" : nacionality
     }
-    parents(anamnese)
+    parents_id(anamnese)

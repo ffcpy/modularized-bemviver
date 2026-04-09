@@ -1,6 +1,6 @@
 
 from utils.utils import obrigatory_question, float_question
-from food import *
+from .food import *
 
 def sleep_routine(anamnese):
     print("--------------------------------------------")

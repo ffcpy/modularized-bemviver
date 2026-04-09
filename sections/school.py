@@ -1,7 +1,7 @@
 
 from .school_hist import *
 
-def school(anamnese):
+def school_info(anamnese):
     print("1.2 DADOS ESCOLARES")
     while True:
         try:
@@ -11,9 +11,9 @@ def school(anamnese):
         except:
             print("Digite um nome válido.")
     while True:
-        type_school = int(input("(1) - Particular\n (2) - Pública\n(3) - Bilingue?:\n"))
         try:
             type_school = int(input("(1) - Particular\n (2) - Pública\n(3) - Bilingue?:\n"))
+            break
     
         except:
             print("Digite uma opção válida.")

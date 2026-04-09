@@ -1,5 +1,5 @@
 from utils.utils import obrigatory_question, question_sn
-from family_histc import *
+from .family_histc import *
 
 
 

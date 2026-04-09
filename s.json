@@ -1,0 +1,233 @@
+{
+    "Identificacao": {
+        "Nome": "s",
+        "Data_de_Nascimento": "2003-11-19 00:00:00",
+        "Idade": 2,
+        "Genero": "M",
+        "Endereco": "s",
+        "Naturalidade": "s"
+    },
+    "Responsaveis": {
+        "Nome_da_mae": "s",
+        "Profissao": "s",
+        "Telefone": "1"
+    },
+    "Dados_Escolares": {
+        "Nome_da_Escola": "S",
+        "Tipo_de_escola": 1,
+        "Periodo": 1,
+        "Professor": "S"
+    },
+    "Historico_Escolar": {
+        "Acompanhante_Terapeutico": {
+            "Tipo": null,
+            "Tempo": null
+        },
+        "Dificuldades_Academicas": "s",
+        "Comportamento": "s",
+        "Relacao_Professores": 1,
+        "Adaptacoes_Acp_Planos": "1",
+        "Recursos_Escolares": 1,
+        "Transporte": "s"
+    },
+    "Diagnostico": {
+        "Queixa": "s",
+        "Idade_Diagnostico": 1,
+        "Profissional_Diagnostico": "s",
+        "Tratamentos": "s",
+        "Uso_de_Medicacao": 1,
+        "Info_medicacao": {
+            "Nome_medicacao": "s",
+            "Horario_medicacao": "s",
+            "Dose_medicacao": "s"
+        },
+        "Alergia": 1,
+        "Quais_alergias": "s",
+        "Vacinacao_em_dia": 1,
+        "Condicoes_medicas": 1,
+        "Quais_condicoes": "s"
+    },
+    "Gestacao": {
+        "Sobre_gestacao": "s",
+        "Tipo_parto": "s",
+        "Peso_nascimento": 1.0,
+        "Internacao_ao_nascer": 1,
+        "Tempo_aleitamento": "1"
+    },
+    "Desenvolvimento": {
+        "Idade_ao:": {
+            "Engatinhar": "1",
+            "Andar": "1",
+            "Primeras_palavras": "1",
+            "COntrole_de_fralda": "1"
+        },
+        "Dificuldade_motora": "1",
+        "Atrasos_identificados": "S",
+        "Conv_traumas_intern": "S",
+        "Quais": "s"
+    },
+    "Atendimentos_atuais": {
+        "Psiquiatra": {
+            "Nome": "s",
+            "Contato": 1,
+            "Diagnostico_e_tempo": "s",
+            "Frequencia": "s"
+        },
+        "Neuropediatra": {
+            "Nome": "s",
+            "Contato": 1,
+            "Laudos_rel_aval": true,
+            "Recomend_especif": "ss",
+            "Sinais_apontados": "s"
+        },
+        "Psicologo": {},
+        "Fonoaudiologo": {},
+        "Terapia_Ocupacional": {},
+        "Nutricionista": {},
+        "Psicopedagogo": {},
+        "Psicomotricista": {},
+        "Acompanhante_Terapeutica": {},
+        "Musicoterapia": {}
+    },
+    "Comunicacao_e_Linguagem": {
+        "Atraso_linguagem": true,
+        "Como_comunica": "s",
+        "Ecolalia": true,
+        "Conv_interp": true,
+        "Voc_adequeado_idade": true,
+        "Fala_compreensivel": true
+    },
+    "Interacao_social_e_comportamento": {
+        "Interacao": true,
+        "Interacao_adultos": true,
+        "Inte_brincadeiras": true,
+        "Faz_d_conta/imitacao": true,
+        "Comportamento_brincar": "s",
+        "Mudanca_rotina": "s",
+        "Movimento_rep": true,
+        "Hiperfoco": "s",
+        "Resposta_frustracao": "s",
+        "Hetero/autolesivo": true,
+        "Medo_ans_sens_sensorial": "s"
+    },
+    "Atividades_Telas_e_rotina": {
+        "Tempo_dia_tela": "s",
+        "Pref_brincadeiras": "s",
+        "Brinquedos_pref": "s"
+    },
+    "Rotina_do_Sono": {
+        "Horario_dormir": "s",
+        "Horario_acordar": "ss1",
+        "Media_sono": 1.0,
+        "Dificuldade_sono": "s",
+        "Rituais_dormir": "s"
+    },
+    "Alimentacao": {
+        "tipo_alim": "s",
+        "intolerancia_alim": "s",
+        "seletividade_alim": "s",
+        "hor_alim": "s",
+        "uso_supemento": true,
+        "refluxos_vomitos": true,
+        "fezes": "s"
+    },
+    "Higiene_e_Autonomia": {},
+    "Historico_Familiar": {
+        "antecedentes_fam": true,
+        "quem_mora": "s",
+        "rel_pais": "s",
+        "rel_rdapoio": "s"
+    },
+    "Rotina_Diaria": {
+        "dia_tipico": {
+            "manha": "s",
+            "tarde": "s",
+            "noite": "s"
+        },
+        "maior_parte_tempo": "s",
+        "atividades": "s",
+        "regras_casa": true,
+        "familia_atendimentos": true,
+        "comportamentos_ambiente": "s"
+    },
+    "Atividades_e_Trabalho_dos_Pais": {
+        "atividades_crianca": "s",
+        "cond_trab_pais": "s",
+        "temp_qual_crianca": "s"
+    },
+    "Objetivos_e_Expectativas": {
+        "expec_curto_prazo": "s",
+        "expec_medio_prazo": "s",
+        "expec_longo_prazo": "s",
+        "objetivos": "s"
+    },
+    "Observacoes": {
+        "imp_inicias": "s",
+        "int_proposta": "s",
+        "expr_dur_anamnese": "s",
+        "comportamentos": "s"
+    },
+    "Encaminhamento": {
+        "psicologia": {
+            "encaminhar": true,
+            "psicoterapia": null,
+            "aba": null
+        },
+        "fonoaudilogia": true,
+        "terapia_ocupacional": true,
+        "psicopedagogia": true,
+        "nutricionista": true,
+        "musicoterapia": true,
+        "psicomotricidade": false
+    },
+    "Finalizacao": {
+        "data_preenchimento": "09/04/2026",
+        "profissional_resp": "agora vai por favor DEUS",
+        "crp_registro": 12123
+    },
+    "Psicologo": {
+        "Nome": "s",
+        "Contato": 1,
+        "Objetivos": "s",
+        "Estrategias": "s",
+        "Frequencia": "s"
+    },
+    "Fonoaudiologo": {
+        "Nome": "s",
+        "Contato": 1,
+        "Nivel_linguagem": "s",
+        "Recursos_alt": true
+    },
+    "Terapia_Ocupacional": {
+        "Nome": "s",
+        "Contato": 1,
+        "Queixas": "s",
+        "Objetivos": "s",
+        "Adaptacoes": "s"
+    },
+    "Nutricionista": {
+        "Nome": "s",
+        "Contato": 1
+    },
+    "Psicopedagogo": {
+        "Nome": "s",
+        "Contato": 1
+    },
+    "Psicomotricista": {
+        "Nome": "s",
+        "Contato": 1
+    },
+    "Acompanhante_Terapeutica": {
+        "Nome": "s",
+        "Contato": 1
+    },
+    "Musicoterapia": {
+        "Nome": "s",
+        "Contato": 1
+    },
+    "Higiene_e_autonomia": {
+        "nivel_autonomia": "s",
+        "enurese_encoprese": true,
+        "frequencia": null
+    }
+}

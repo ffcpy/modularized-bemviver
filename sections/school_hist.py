@@ -3,13 +3,13 @@ from .diagnostic import *
 def historical_school(anamnese):
     print("2. HISTÓRICO ESCOLAR")
     while True:
+        question1_1 = None
+        question1_2 = None
         question1 = input("Possui Acompanhante Terapêutica?:  ").strip().upper()
         if question1 in ["S", "SIM", "N", "NÃO"]:
             break
         else:
             print("Digite uma opção válida.")
-        question1_1 = None
-        question1_2 = None
         if question1 in["S", "SIM"]:
             while True:
                 try:
